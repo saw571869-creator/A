@@ -1,0 +1,13 @@
+package com.example.database
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "barcodes")
+data class BarcodeEntity(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val title: String,
+    val url: String,
+    val timestamp: Long = System.currentTimeMillis(),
+    val isFavorite: Boolean = false
+)

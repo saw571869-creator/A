@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">فولت</string>
+    <string name="shortcut_camera_short">كاميرا فولت</string>
+    <string name="shortcut_camera_long">الكاميرا السريعة لقراءة الباركود</string>
+    <string name="shortcut_generate_short">إنشاء باركود</string>
+    <string name="shortcut_generate_long">إنشاء وتوليد باركود جديد</string>
+    <string name="shortcut_history_short">سجلات فولت</string>
+    <string name="shortcut_history_long">عرض مجلدات وسجلات الباركود</string>
+    <string name="shortcut_search_short">البحث الفوري</string>
+    <string name="shortcut_search_long">البحث السريع في السجلات</string>
+    <string name="shortcut_profile_short">حسابي</string>
+    <string name="shortcut_profile_long">حساب فولت الشخصي</string>
+    <string name="shortcut_settings_short">الإعدادات</string>
+    <string name="shortcut_settings_long">إعدادات التطبيق والأذونات</string>
+</resources>

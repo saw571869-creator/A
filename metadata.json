@@ -1,0 +1,6 @@
+{
+  "name": "فولت",
+  "description": "تطبيق لإنشاء الباركود ورموز الاستجابة السريعة (QR Code) بسهولة واحترافية من روابط المواقع، مع ميزات تتبع السجلات والتحكم بالإعدادات ومسح الكود عبر الكاميرا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
